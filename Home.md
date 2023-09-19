@@ -1,1 +1,1 @@
-Bem vindo à wiki do nosso Projeto Interdisciplinar!
+Bem vindo a wiki do nosso Projeto Interdisciplinar!
