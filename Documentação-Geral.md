@@ -10,7 +10,7 @@ Apenas retemos as informações coletadas pelo tempo necessário para fornecer o
 
 Não compartilhamos informações de identificação pessoal publicamente ou com terceiros, exceto quando exigido por lei.
 
-O uso continuado de nosso aplicativo será considerado como aceitação de nossas práticas em torno de privacidade e informações pessoais. Se você tiver alguma dúvida sobre como lidamos com dados do usuário e informações pessoais, entre em contacto connosco.
+O uso continuado de nosso aplicativo será considerado como aceitação de nossas práticas em torno de privacidade e informações pessoais. Se você tiver alguma dúvida sobre como lidamos com dados do usuário e informações pessoais, entre em contato conosco.
 
 
 ### Informações coletadas
@@ -57,7 +57,7 @@ Ao acessar ao aplicativo EcoTrack, concorda em cumprir estes termos de serviço,
 4. remover quaisquer direitos autorais ou outras notações de propriedade dos materiais; ou 
 5. transferir os materiais para outra pessoa ou 'espelhe' os materiais em qualquer outro servidor.
 
-Esta licença será automaticamente rescindida se você violar alguma dessas restrições e poderá ser rescindida por EcoTrack a qualquer momento. Ao encerrar a visualização desses materiais ou após o término desta licença, você deve apagar todos os materiais baixados em sua posse, seja em formato eletrónico ou impresso.
+Esta licença será automaticamente rescindida se você violar alguma dessas restrições e poderá ser rescindida por EcoTrack a qualquer momento. Ao encerrar a visualização desses materiais ou após o término desta licença, você deve apagar todos os materiais baixados em sua posse, seja em formato eletrônico ou impresso.
 
 ### Isenção de responsabilidade
 
@@ -66,7 +66,7 @@ Além disso, o EcoTrack não garante ou faz qualquer representação relativa à
 
 ### Limitações
 
-Em nenhum caso o EcoTrack ou seus fornecedores serão responsáveis ​​por quaisquer danos (incluindo, sem limitação, danos por perda de dados ou lucro ou devido a interrupção dos negócios) decorrentes do uso ou da incapacidade de usar os materiais em EcoTrack, mesmo que EcoTrack ou um representante autorizado da EcoTrack tenha sido notificado oralmente ou por escrito da possibilidade de tais danos. Como algumas jurisdições não permitem limitações em garantias implícitas, ou limitações de responsabilidade por danos conseqüentes ou incidentais, essas limitações podem não se aplicar a você.
+Em nenhum caso o EcoTrack ou seus fornecedores serão responsáveis ​​por quaisquer danos (incluindo, sem limitação, danos por perda de dados ou lucro ou devido a interrupção dos negócios) decorrentes do uso ou da incapacidade de usar os materiais em EcoTrack, mesmo que EcoTrack ou um representante autorizado da EcoTrack tenha sido notificado oralmente ou por escrito da possibilidade de tais danos. Como algumas jurisdições não permitem limitações em garantias implícitas, ou limitações de responsabilidade por danos consequentes ou incidentais, essas limitações podem não se aplicar a você.
 
 ### Precisão dos materiais
 
@@ -86,5 +86,5 @@ Estes termos e condições são regidos e interpretados de acordo com as leis do
 
 # Contato e Suporte
 
-Os usuários podem contatar nosso suporte atraves do email ecotrack@contato.com.br
+Os usuários podem contatar nosso suporte através do email ecotrack@contato.com.br
 
